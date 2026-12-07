@@ -1,0 +1,124 @@
+/* =========================================================
+   Roblox Club - Starter CSS Stylesheet
+   ========================================================= */
+
+/* 1. Base Page Reset & Default Typography */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  /* TODO: Set a readable dark text color and a soft page background color */
+  color: #c62e2e;
+  background-color: #1a1a1a;
+}
+
+/* 2. Reusable Layout Container Class */
+.container {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* 3. Header & Background Gradient */
+.hero-banner {
+  /* TODO: Replace this solid color with a CSS linear-gradient or radial-gradient */
+  background: linear-gradient(135deg,#1a1a1a, #b8860b);
+  color: #ffffff;
+  text-align: center;
+  padding: 3rem 1rem;
+  margin-bottom: 2rem;
+}
+
+/* 4. Navigation Links */
+.main-nav {
+  margin-top: 1.5rem;
+}
+
+.nav-link {
+  display: inline-block;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  margin: 0 0.3rem;
+  border-radius: 6px;
+  background-color: rgba(255,255,255,0.14);
+  transition: background-color 0.2s ease; 
+
+  /* TODO: Add a subtle background color and hover transition */
+}
+
+
+  .navlink:hover {
+    background-color: rgba(225,225, 225, 0.28);
+  }
+
+
+/* 5. Reusable Card Class for Sections */
+.card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+.card h2 {
+  color: #4a2c2a;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #4a2c2a;
+  padding-bottom: 0.5rem;
+}
+
+/* 6. Images & Media */
+.featured-img {
+  width: 280px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 2px soild #b8860b;
+  /* TODO: Add a border or subtle shadow to frame your image */
+}
+
+/* 7. Lists & Custom Classes */
+/* TODO: Create and style at least 2 custom classes (e.g., .highlight, .menu-list) */
+
+.highlight {
+color: #8a5a00; 
+font-weight: 800;
+}
+
+.menu-list {
+  list-style-type: sqaure;
+  padding-left: 1.25 rem; 
+}
+
+
+
+/* Flexbox Helper for Nested Content */
+.content-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.text-block {
+  flex: 1;
+  min-width: 250px;
+}
+
+.text-block p {
+  margin-bottom: 1rem;
+}
+
+/* 8. Footer */
+.site-footer {
+  text-align: center;
+  padding: 1.5rem;
+  color: #57534e;
+  font-size: 0.9rem;
+}
